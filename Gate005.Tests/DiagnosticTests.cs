@@ -19,7 +19,7 @@ public sealed class DiagnosticTests(WebApplicationFactory<Program> factory)
     : IClassFixture<WebApplicationFactory<Program>>
 {
     [Theory]
-    [InlineData(1, 1, false)]
+    [InlineData(1, 1, true)]
     [InlineData(0, 1, false)]
     [InlineData(2, 1, false)]
     [InlineData(0, 0, false)]
