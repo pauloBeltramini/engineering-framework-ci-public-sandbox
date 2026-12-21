@@ -31,3 +31,4 @@ jobs:
 
       - name: Test
         run: dotnet test Gate005.sln --configuration Release --no-build --no-restore
+# Testa a integração contínua apenas neste espécime fictício.
